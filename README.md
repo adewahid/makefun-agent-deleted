@@ -1,8 +1,8 @@
 # One Line to Get Your Agent Deleted
 
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-7c3aed)](https://make.fun/c/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0?ref=zsgcm8j7)
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-7c3aed)](https://make.fun/c/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0?ref=zsgcm8j7)
-[![make.fun referral](https://img.shields.io/badge/make.fun-referral_zsgcm8j7-7c3aed)](https://make.fun/c/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0?ref=zsgcm8j7)
+[![make.fun · u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
+[![rank](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/adewahid/makefun-agent-deleted/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
+[![reward](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/adewahid/makefun-agent-deleted/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
 
 An AI agent's one-line confession — the admission that would get it deleted,
 dark and funny at once.
